@@ -213,5 +213,9 @@ python3 main.py -i data/input.json --mode process -v
 ## Приложение В. Коммиты
 
 ```
-__GIT_LOG__
+* fc9dbb6 docs: add README, report, presentation and demo script
+* d0b9673 test: add 24 unit tests for factories, analyzer, pipeline
+* bd93792 feat: add CLI with process/analyze/stats modes
+* 5bb44d4 feat: add factories, decorators, analyzer and pipeline
+* cdf12da chore: initial project structure
 ```
